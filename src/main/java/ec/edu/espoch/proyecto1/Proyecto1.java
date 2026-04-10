@@ -1,16 +1,17 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
-
 package ec.edu.espoch.proyecto1;
 
-/**
- *
- * @author HP
- */
 public class Proyecto1 {
 
-    public static void main(String[] args) {
-        System.out.println("Hello World!");
-    }
+    public static void main(String[] args) {        
+       Persona [] personas;
+       personas = new Persona [3];
+       
+       personas [0] = new Persona("Pedro","Aguilar",2100);
+       personas [1] = new Persona("Eimy","Romero",45798);
+       personas [2] = new Persona("Marina","Ronquillo",45468);
+       
+       for(int i=0; i< personas.length; i++){
+           personas[i].imprimir();
+       }   
+    }         
 }
